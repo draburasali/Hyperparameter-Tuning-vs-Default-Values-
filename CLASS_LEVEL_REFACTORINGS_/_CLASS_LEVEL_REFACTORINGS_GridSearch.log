@@ -1,0 +1,403 @@
+2026-12-04 17:37:52,889 - INFO -  ====================  Extract Interface_Clean_Balanced.csv  ==================== 
+2026-12-04 17:37:53,035 - INFO - Initial dataset shape: 19662 rows, 46 columns
+2026-12-04 17:37:53,085 - INFO - No columns to drop.
+2026-12-04 17:37:53,085 - INFO - Final dataset shape after dropping columns and remove duplicates: 19662 rows, 46 columns
+2026-12-04 17:37:53,155 - INFO - Instances before balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 17:37:53,185 - INFO - Instances after balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 17:37:53,208 - INFO - Preprocessing time: 0.318 seconds
+2026-12-04 17:37:53,232 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier RF 
+2026-12-04 17:38:25,139 - INFO - {'bootstrap': True, 'ccp_alpha': 0.0, 'class_weight': None, 'criterion': 'entropy', 'max_depth': 30, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 200, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}
+2026-12-04 17:38:25,139 - INFO - HyperTuning time for Classifier RF: GridSearch: 32.000 seconds
+2026-12-04 17:38:27,915 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 17:38:27,916 - INFO - {'Classifier': 'RF', 'Accuracy': 90.61, 'Precision': 90.45, 'Recall': 90.81, 'F1-score': 90.63, 'F1-micro': 90.61, 'F1-weight': 90.61, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:38:27,917 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 17:38:27,917 - INFO - {'Classifier': 'RF', 'Accuracy': 91.02, 'Precision': 91.16, 'Recall': 90.85, 'F1-score': 91.0, 'F1-micro': 91.02, 'F1-weight': 91.02, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:38:27,917 - INFO - {'Classifier': 'RF', 'Accuracy': 90.51, 'Precision': 91.21, 'Recall': 89.66, 'F1-score': 90.43, 'F1-micro': 90.51, 'F1-weight': 90.51, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:38:27,917 - INFO - {'Classifier': 'RF', 'Accuracy': 89.24, 'Precision': 88.65, 'Recall': 90.0, 'F1-score': 89.32, 'F1-micro': 89.24, 'F1-weight': 89.24, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:38:27,917 - INFO - {'Classifier': 'RF', 'Accuracy': 91.53, 'Precision': 90.43, 'Recall': 92.88, 'F1-score': 91.64, 'F1-micro': 91.53, 'F1-weight': 91.52, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:38:27,917 - INFO - {'Classifier': 'RF', 'Accuracy': 90.75, 'Precision': 90.83, 'Recall': 90.68, 'F1-score': 90.75, 'F1-micro': 90.75, 'F1-weight': 90.75, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:38:27,917 - INFO - --------------------- Extract Interface_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 17:38:27,917 - INFO - Training and evaluation time for RF: 34.685 seconds
+2026-12-04 17:38:27,921 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier XGB 
+2026-12-04 17:40:39,902 - INFO - {'objective': 'binary:logistic', 'base_score': None, 'booster': None, 'callbacks': None, 'colsample_bylevel': None, 'colsample_bynode': None, 'colsample_bytree': 1.0, 'device': None, 'early_stopping_rounds': None, 'enable_categorical': False, 'eval_metric': None, 'feature_types': None, 'feature_weights': None, 'gamma': None, 'grow_policy': None, 'importance_type': None, 'interaction_constraints': None, 'learning_rate': 0.1, 'max_bin': None, 'max_cat_threshold': None, 'max_cat_to_onehot': None, 'max_delta_step': None, 'max_depth': 3, 'max_leaves': None, 'min_child_weight': None, 'missing': nan, 'monotone_constraints': None, 'multi_strategy': None, 'n_estimators': 500, 'n_jobs': -1, 'num_parallel_tree': None, 'random_state': 42, 'reg_alpha': None, 'reg_lambda': None, 'sampling_method': None, 'scale_pos_weight': None, 'subsample': 1.0, 'tree_method': None, 'validate_parameters': None, 'verbosity': None}
+2026-12-04 17:40:39,902 - INFO - HyperTuning time for Classifier XGB: GridSearch: 132.000 seconds
+2026-12-04 17:40:40,925 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 17:40:40,926 - INFO - {'Classifier': 'XGB', 'Accuracy': 90.59, 'Precision': 90.44, 'Recall': 90.81, 'F1-score': 90.61, 'F1-micro': 90.59, 'F1-weight': 90.59, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:40,926 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 17:40:40,926 - INFO - {'Classifier': 'XGB', 'Accuracy': 90.51, 'Precision': 90.1, 'Recall': 91.02, 'F1-score': 90.56, 'F1-micro': 90.51, 'F1-weight': 90.51, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:40,926 - INFO - {'Classifier': 'XGB', 'Accuracy': 90.59, 'Precision': 91.65, 'Recall': 89.32, 'F1-score': 90.47, 'F1-micro': 90.59, 'F1-weight': 90.59, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:40,926 - INFO - {'Classifier': 'XGB', 'Accuracy': 89.92, 'Precision': 89.71, 'Recall': 90.17, 'F1-score': 89.94, 'F1-micro': 89.92, 'F1-weight': 89.92, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:40,926 - INFO - {'Classifier': 'XGB', 'Accuracy': 90.68, 'Precision': 88.96, 'Recall': 92.88, 'F1-score': 90.88, 'F1-micro': 90.68, 'F1-weight': 90.67, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:40,926 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.26, 'Precision': 91.77, 'Recall': 90.68, 'F1-score': 91.22, 'F1-micro': 91.26, 'F1-weight': 91.26, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:40,926 - INFO - --------------------- Extract Interface_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 17:40:40,927 - INFO - Training and evaluation time for XGB: 133.006 seconds
+2026-12-04 17:40:40,927 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier LR 
+2026-12-04 17:40:41,940 - INFO - {'C': 10.0, 'class_weight': None, 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'l1', 'random_state': 42, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}
+2026-12-04 17:40:41,940 - INFO - HyperTuning time for Classifier LR: GridSearch: 1.000 seconds
+2026-12-04 17:40:42,234 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 17:40:42,235 - INFO - {'Classifier': 'LR', 'Accuracy': 86.44, 'Precision': 82.35, 'Recall': 92.81, 'F1-score': 87.26, 'F1-micro': 86.44, 'F1-weight': 86.38, 'Brier': 0.1, 'AUC': 0.92, 'MCC': 0.73, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:42,235 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 17:40:42,235 - INFO - {'Classifier': 'LR', 'Accuracy': 86.95, 'Precision': 83.44, 'Recall': 92.2, 'F1-score': 87.6, 'F1-micro': 86.95, 'F1-weight': 86.91, 'Brier': 0.1, 'AUC': 0.93, 'MCC': 0.73, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:42,235 - INFO - {'Classifier': 'LR', 'Accuracy': 87.63, 'Precision': 84.26, 'Recall': 92.54, 'F1-score': 88.21, 'F1-micro': 87.63, 'F1-weight': 87.6, 'Brier': 0.09, 'AUC': 0.93, 'MCC': 0.73, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:42,235 - INFO - {'Classifier': 'LR', 'Accuracy': 84.83, 'Precision': 80.63, 'Recall': 91.69, 'F1-score': 85.8, 'F1-micro': 84.83, 'F1-weight': 84.76, 'Brier': 0.11, 'AUC': 0.9, 'MCC': 0.73, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:42,235 - INFO - {'Classifier': 'LR', 'Accuracy': 87.12, 'Precision': 82.59, 'Recall': 94.07, 'F1-score': 87.96, 'F1-micro': 87.12, 'F1-weight': 87.06, 'Brier': 0.1, 'AUC': 0.93, 'MCC': 0.73, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:42,235 - INFO - {'Classifier': 'LR', 'Accuracy': 85.67, 'Precision': 80.82, 'Recall': 93.56, 'F1-score': 86.72, 'F1-micro': 85.67, 'F1-weight': 85.58, 'Brier': 0.1, 'AUC': 0.92, 'MCC': 0.73, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:40:42,235 - INFO - --------------------- Extract Interface_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 17:40:42,235 - INFO - Training and evaluation time for LR: 1.308 seconds
+2026-12-04 17:40:42,236 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier ANN 
+2026-12-04 17:57:50,028 - INFO - {'model': None, 'build_fn': <function ANN at 0x000001B2EAC6E2A0>, 'warm_start': False, 'random_state': None, 'optimizer': 'rmsprop', 'loss': 'binary_crossentropy', 'metrics': None, 'batch_size': 32, 'validation_batch_size': None, 'verbose': 2, 'callbacks': [<keras.src.callbacks.early_stopping.EarlyStopping object at 0x000001B28D99BA90>], 'validation_split': 0.0, 'shuffle': True, 'run_eagerly': False, 'epochs': 50, 'class_weight': None, 'model__activation': 'relu', 'model__neurons': 32, 'model__optimizer': 'rmsprop'}
+2026-12-04 17:57:50,028 - INFO - HyperTuning time for Classifier ANN: GridSearch: 1028.000 seconds
+2026-12-04 17:58:26,564 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 17:58:26,565 - INFO - {'Classifier': 'ANN', 'Accuracy': 88.81, 'Precision': 86.07, 'Recall': 92.68, 'F1-score': 89.23, 'F1-micro': 88.81, 'F1-weight': 88.79, 'Brier': nan, 'AUC': nan, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:58:26,565 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 17:58:26,565 - INFO - {'Classifier': 'ANN', 'Accuracy': 88.9, 'Precision': 85.36, 'Recall': 93.9, 'F1-score': 89.43, 'F1-micro': 88.9, 'F1-weight': 88.87, 'Brier': nan, 'AUC': nan, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:58:26,565 - INFO - {'Classifier': 'ANN', 'Accuracy': 88.98, 'Precision': 87.1, 'Recall': 91.53, 'F1-score': 89.26, 'F1-micro': 88.98, 'F1-weight': 88.98, 'Brier': nan, 'AUC': nan, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:58:26,565 - INFO - {'Classifier': 'ANN', 'Accuracy': 88.14, 'Precision': 84.94, 'Recall': 92.71, 'F1-score': 88.65, 'F1-micro': 88.14, 'F1-weight': 88.11, 'Brier': nan, 'AUC': nan, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:58:26,565 - INFO - {'Classifier': 'ANN', 'Accuracy': 89.58, 'Precision': 88.47, 'Recall': 91.02, 'F1-score': 89.72, 'F1-micro': 89.58, 'F1-weight': 89.57, 'Brier': nan, 'AUC': nan, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:58:26,566 - INFO - {'Classifier': 'ANN', 'Accuracy': 88.46, 'Precision': 84.5, 'Recall': 94.24, 'F1-score': 89.1, 'F1-micro': 88.46, 'F1-weight': 88.43, 'Brier': nan, 'AUC': nan, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 17:58:26,566 - INFO - --------------------- Extract Interface_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 17:58:26,566 - INFO - Training and evaluation time for ANN: 1064.331 seconds
+2026-12-04 17:58:26,566 - INFO -  ====================  Move And Rename Class_Clean_Balanced.csv  ==================== 
+2026-12-04 17:58:26,811 - INFO - Initial dataset shape: 19662 rows, 46 columns
+2026-12-04 17:58:26,854 - INFO - No columns to drop.
+2026-12-04 17:58:26,854 - INFO - Final dataset shape after dropping columns and remove duplicates: 19662 rows, 46 columns
+2026-12-04 17:58:26,908 - INFO - Instances before balancing: Counter({1: 9831, 0: 9831})
+2026-12-04 17:58:26,934 - INFO - Instances after balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 17:58:26,950 - INFO - Preprocessing time: 0.384 seconds
+2026-12-04 17:58:26,966 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier RF 
+2026-12-04 17:58:49,959 - INFO - {'bootstrap': True, 'ccp_alpha': 0.0, 'class_weight': None, 'criterion': 'entropy', 'max_depth': 30, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 200, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}
+2026-12-04 17:58:49,960 - INFO - HyperTuning time for Classifier RF: GridSearch: 23.000 seconds
+2026-12-04 17:58:52,234 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 17:58:52,234 - INFO - {'Classifier': 'RF', 'Accuracy': 98.46, 'Precision': 98.48, 'Recall': 98.44, 'F1-score': 98.46, 'F1-micro': 98.46, 'F1-weight': 98.46, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.97, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 17:58:52,235 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 17:58:52,235 - INFO - {'Classifier': 'RF', 'Accuracy': 98.31, 'Precision': 98.97, 'Recall': 97.63, 'F1-score': 98.29, 'F1-micro': 98.31, 'F1-weight': 98.31, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.97, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 17:58:52,236 - INFO - {'Classifier': 'RF', 'Accuracy': 98.31, 'Precision': 98.31, 'Recall': 98.31, 'F1-score': 98.31, 'F1-micro': 98.31, 'F1-weight': 98.31, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.97, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 17:58:52,236 - INFO - {'Classifier': 'RF', 'Accuracy': 98.56, 'Precision': 98.15, 'Recall': 98.98, 'F1-score': 98.57, 'F1-micro': 98.56, 'F1-weight': 98.56, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.97, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 17:58:52,237 - INFO - {'Classifier': 'RF', 'Accuracy': 98.81, 'Precision': 98.48, 'Recall': 99.15, 'F1-score': 98.82, 'F1-micro': 98.81, 'F1-weight': 98.81, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.97, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 17:58:52,237 - INFO - {'Classifier': 'RF', 'Accuracy': 98.3, 'Precision': 98.47, 'Recall': 98.14, 'F1-score': 98.3, 'F1-micro': 98.3, 'F1-weight': 98.3, 'Brier': 0.02, 'AUC': 1.0, 'MCC': 0.97, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 17:58:52,238 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 17:58:52,238 - INFO - Training and evaluation time for RF: 25.272 seconds
+2026-12-04 17:58:52,239 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier XGB 
+2026-12-04 18:00:38,961 - INFO - {'objective': 'binary:logistic', 'base_score': None, 'booster': None, 'callbacks': None, 'colsample_bylevel': None, 'colsample_bynode': None, 'colsample_bytree': 0.6, 'device': None, 'early_stopping_rounds': None, 'enable_categorical': False, 'eval_metric': None, 'feature_types': None, 'feature_weights': None, 'gamma': None, 'grow_policy': None, 'importance_type': None, 'interaction_constraints': None, 'learning_rate': 0.1, 'max_bin': None, 'max_cat_threshold': None, 'max_cat_to_onehot': None, 'max_delta_step': None, 'max_depth': 9, 'max_leaves': None, 'min_child_weight': None, 'missing': nan, 'monotone_constraints': None, 'multi_strategy': None, 'n_estimators': 500, 'n_jobs': -1, 'num_parallel_tree': None, 'random_state': 42, 'reg_alpha': None, 'reg_lambda': None, 'sampling_method': None, 'scale_pos_weight': None, 'subsample': 0.7, 'tree_method': None, 'validate_parameters': None, 'verbosity': None}
+2026-12-04 18:00:38,962 - INFO - HyperTuning time for Classifier XGB: GridSearch: 107.000 seconds
+2026-12-04 18:00:40,957 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:00:40,957 - INFO - {'Classifier': 'XGB', 'Accuracy': 99.36, 'Precision': 99.56, 'Recall': 99.15, 'F1-score': 99.35, 'F1-micro': 99.36, 'F1-weight': 99.36, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.99, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:40,958 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:00:40,958 - INFO - {'Classifier': 'XGB', 'Accuracy': 99.24, 'Precision': 99.83, 'Recall': 98.64, 'F1-score': 99.23, 'F1-micro': 99.24, 'F1-weight': 99.24, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.99, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:40,958 - INFO - {'Classifier': 'XGB', 'Accuracy': 99.41, 'Precision': 99.66, 'Recall': 99.15, 'F1-score': 99.41, 'F1-micro': 99.41, 'F1-weight': 99.41, 'Brier': 0.0, 'AUC': 1.0, 'MCC': 0.99, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:40,958 - INFO - {'Classifier': 'XGB', 'Accuracy': 99.41, 'Precision': 99.49, 'Recall': 99.32, 'F1-score': 99.41, 'F1-micro': 99.41, 'F1-weight': 99.41, 'Brier': 0.0, 'AUC': 1.0, 'MCC': 0.99, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:40,958 - INFO - {'Classifier': 'XGB', 'Accuracy': 99.32, 'Precision': 99.32, 'Recall': 99.32, 'F1-score': 99.32, 'F1-micro': 99.32, 'F1-weight': 99.32, 'Brier': 0.01, 'AUC': 1.0, 'MCC': 0.99, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:40,958 - INFO - {'Classifier': 'XGB', 'Accuracy': 99.41, 'Precision': 99.49, 'Recall': 99.32, 'F1-score': 99.41, 'F1-micro': 99.41, 'F1-weight': 99.41, 'Brier': 0.0, 'AUC': 1.0, 'MCC': 0.99, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:40,958 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:00:40,958 - INFO - Training and evaluation time for XGB: 108.720 seconds
+2026-12-04 18:00:40,959 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier LR 
+2026-12-04 18:00:41,618 - INFO - {'C': 10.0, 'class_weight': None, 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'l1', 'random_state': 42, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}
+2026-12-04 18:00:41,618 - INFO - HyperTuning time for Classifier LR: GridSearch: 1.000 seconds
+2026-12-04 18:00:41,820 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:00:41,821 - INFO - {'Classifier': 'LR', 'Accuracy': 94.27, 'Precision': 91.85, 'Recall': 97.19, 'F1-score': 94.44, 'F1-micro': 94.27, 'F1-weight': 94.26, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:41,821 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:00:41,821 - INFO - {'Classifier': 'LR', 'Accuracy': 95.59, 'Precision': 93.95, 'Recall': 97.46, 'F1-score': 95.67, 'F1-micro': 95.59, 'F1-weight': 95.59, 'Brier': 0.04, 'AUC': 0.99, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:41,821 - INFO - {'Classifier': 'LR', 'Accuracy': 93.81, 'Precision': 91.23, 'Recall': 96.95, 'F1-score': 94.0, 'F1-micro': 93.81, 'F1-weight': 93.81, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:41,821 - INFO - {'Classifier': 'LR', 'Accuracy': 93.14, 'Precision': 89.95, 'Recall': 97.12, 'F1-score': 93.4, 'F1-micro': 93.14, 'F1-weight': 93.12, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:41,821 - INFO - {'Classifier': 'LR', 'Accuracy': 94.92, 'Precision': 92.47, 'Recall': 97.8, 'F1-score': 95.06, 'F1-micro': 94.92, 'F1-weight': 94.91, 'Brier': 0.04, 'AUC': 0.99, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:41,821 - INFO - {'Classifier': 'LR', 'Accuracy': 93.89, 'Precision': 91.64, 'Recall': 96.61, 'F1-score': 94.06, 'F1-micro': 93.89, 'F1-weight': 93.89, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:00:41,821 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:00:41,821 - INFO - Training and evaluation time for LR: 0.861 seconds
+2026-12-04 18:00:41,822 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier ANN 
+2026-12-04 18:18:07,590 - INFO - {'model': None, 'build_fn': <function ANN at 0x000001B2EAC6E2A0>, 'warm_start': False, 'random_state': None, 'optimizer': 'rmsprop', 'loss': 'binary_crossentropy', 'metrics': None, 'batch_size': 32, 'validation_batch_size': None, 'verbose': 2, 'callbacks': [<keras.src.callbacks.early_stopping.EarlyStopping object at 0x000001B2AC762B10>], 'validation_split': 0.0, 'shuffle': True, 'run_eagerly': False, 'epochs': 50, 'class_weight': None, 'model__activation': 'relu', 'model__neurons': 128, 'model__optimizer': 'adam'}
+2026-12-04 18:18:07,590 - INFO - HyperTuning time for Classifier ANN: GridSearch: 1046.000 seconds
+2026-12-04 18:18:44,523 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:18:44,523 - INFO - {'Classifier': 'ANN', 'Accuracy': 96.07, 'Precision': 93.7, 'Recall': 98.78, 'F1-score': 96.17, 'F1-micro': 96.07, 'F1-weight': 96.06, 'Brier': nan, 'AUC': nan, 'MCC': 0.92, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:18:44,524 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:18:44,524 - INFO - {'Classifier': 'ANN', 'Accuracy': 96.69, 'Precision': 94.22, 'Recall': 99.49, 'F1-score': 96.78, 'F1-micro': 96.69, 'F1-weight': 96.69, 'Brier': nan, 'AUC': nan, 'MCC': 0.92, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:18:44,524 - INFO - {'Classifier': 'ANN', 'Accuracy': 95.76, 'Precision': 93.69, 'Recall': 98.14, 'F1-score': 95.86, 'F1-micro': 95.76, 'F1-weight': 95.76, 'Brier': nan, 'AUC': nan, 'MCC': 0.92, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:18:44,524 - INFO - {'Classifier': 'ANN', 'Accuracy': 95.85, 'Precision': 93.7, 'Recall': 98.31, 'F1-score': 95.95, 'F1-micro': 95.85, 'F1-weight': 95.84, 'Brier': nan, 'AUC': nan, 'MCC': 0.92, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:18:44,524 - INFO - {'Classifier': 'ANN', 'Accuracy': 96.69, 'Precision': 94.36, 'Recall': 99.32, 'F1-score': 96.78, 'F1-micro': 96.69, 'F1-weight': 96.69, 'Brier': nan, 'AUC': nan, 'MCC': 0.92, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:18:44,524 - INFO - {'Classifier': 'ANN', 'Accuracy': 95.34, 'Precision': 92.53, 'Recall': 98.64, 'F1-score': 95.49, 'F1-micro': 95.34, 'F1-weight': 95.33, 'Brier': nan, 'AUC': nan, 'MCC': 0.92, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:18:44,524 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:18:44,524 - INFO - Training and evaluation time for ANN: 1082.703 seconds
+2026-12-04 18:18:44,524 - INFO -  ====================  Extract Subclass_Clean_Balanced.csv  ==================== 
+2026-12-04 18:18:44,701 - INFO - Initial dataset shape: 12680 rows, 46 columns
+2026-12-04 18:18:44,730 - INFO - No columns to drop.
+2026-12-04 18:18:44,730 - INFO - Final dataset shape after dropping columns and remove duplicates: 12680 rows, 46 columns
+2026-12-04 18:18:44,774 - INFO - Instances before balancing: Counter({0: 6340, 1: 6340})
+2026-12-04 18:18:44,791 - INFO - Instances after balancing: Counter({0: 6340, 1: 6340})
+2026-12-04 18:18:44,803 - INFO - Preprocessing time: 0.277 seconds
+2026-12-04 18:18:44,821 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier RF 
+2026-12-04 18:19:02,667 - INFO - {'bootstrap': True, 'ccp_alpha': 0.0, 'class_weight': None, 'criterion': 'gini', 'max_depth': None, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 200, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}
+2026-12-04 18:19:02,668 - INFO - HyperTuning time for Classifier RF: GridSearch: 18.000 seconds
+2026-12-04 18:19:04,322 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:19:04,323 - INFO - {'Classifier': 'RF', 'Accuracy': 90.64, 'Precision': 89.16, 'Recall': 92.59, 'F1-score': 90.82, 'F1-micro': 90.64, 'F1-weight': 90.64, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:19:04,323 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:19:04,323 - INFO - {'Classifier': 'RF', 'Accuracy': 90.41, 'Precision': 88.89, 'Recall': 92.39, 'F1-score': 90.6, 'F1-micro': 90.41, 'F1-weight': 90.4, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:19:04,323 - INFO - {'Classifier': 'RF', 'Accuracy': 90.8, 'Precision': 88.97, 'Recall': 93.18, 'F1-score': 91.03, 'F1-micro': 90.8, 'F1-weight': 90.8, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:19:04,324 - INFO - {'Classifier': 'RF', 'Accuracy': 91.2, 'Precision': 91.29, 'Recall': 91.05, 'F1-score': 91.17, 'F1-micro': 91.2, 'F1-weight': 91.2, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:19:04,324 - INFO - {'Classifier': 'RF', 'Accuracy': 90.41, 'Precision': 87.17, 'Recall': 94.74, 'F1-score': 90.79, 'F1-micro': 90.41, 'F1-weight': 90.39, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:19:04,324 - INFO - {'Classifier': 'RF', 'Accuracy': 90.39, 'Precision': 89.46, 'Recall': 91.58, 'F1-score': 90.51, 'F1-micro': 90.39, 'F1-weight': 90.39, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:19:04,324 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:19:04,324 - INFO - Training and evaluation time for RF: 19.504 seconds
+2026-12-04 18:19:04,325 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier XGB 
+2026-12-04 18:20:47,390 - INFO - {'objective': 'binary:logistic', 'base_score': None, 'booster': None, 'callbacks': None, 'colsample_bylevel': None, 'colsample_bynode': None, 'colsample_bytree': 0.6, 'device': None, 'early_stopping_rounds': None, 'enable_categorical': False, 'eval_metric': None, 'feature_types': None, 'feature_weights': None, 'gamma': None, 'grow_policy': None, 'importance_type': None, 'interaction_constraints': None, 'learning_rate': 0.1, 'max_bin': None, 'max_cat_threshold': None, 'max_cat_to_onehot': None, 'max_delta_step': None, 'max_depth': 9, 'max_leaves': None, 'min_child_weight': None, 'missing': nan, 'monotone_constraints': None, 'multi_strategy': None, 'n_estimators': 500, 'n_jobs': -1, 'num_parallel_tree': None, 'random_state': 42, 'reg_alpha': None, 'reg_lambda': None, 'sampling_method': None, 'scale_pos_weight': None, 'subsample': 1.0, 'tree_method': None, 'validate_parameters': None, 'verbosity': None}
+2026-12-04 18:20:47,390 - INFO - HyperTuning time for Classifier XGB: GridSearch: 103.000 seconds
+2026-12-04 18:20:49,101 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:20:49,101 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.93, 'Precision': 90.81, 'Recall': 93.32, 'F1-score': 92.04, 'F1-micro': 91.93, 'F1-weight': 91.93, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.84, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,102 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:20:49,102 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.85, 'Precision': 90.18, 'Recall': 93.96, 'F1-score': 92.03, 'F1-micro': 91.85, 'F1-weight': 91.85, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.84, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,102 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.46, 'Precision': 91.15, 'Recall': 91.86, 'F1-score': 91.5, 'F1-micro': 91.46, 'F1-weight': 91.46, 'Brier': 0.07, 'AUC': 0.98, 'MCC': 0.84, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,102 - INFO - {'Classifier': 'XGB', 'Accuracy': 92.77, 'Precision': 92.43, 'Recall': 93.16, 'F1-score': 92.79, 'F1-micro': 92.77, 'F1-weight': 92.77, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.84, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,102 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.46, 'Precision': 89.08, 'Recall': 94.47, 'F1-score': 91.7, 'F1-micro': 91.46, 'F1-weight': 91.45, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.84, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,102 - INFO - {'Classifier': 'XGB', 'Accuracy': 92.11, 'Precision': 91.24, 'Recall': 93.16, 'F1-score': 92.19, 'F1-micro': 92.11, 'F1-weight': 92.1, 'Brier': 0.07, 'AUC': 0.98, 'MCC': 0.84, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,102 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:20:49,102 - INFO - Training and evaluation time for XGB: 104.776 seconds
+2026-12-04 18:20:49,103 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier LR 
+2026-12-04 18:20:49,544 - INFO - {'C': 10.0, 'class_weight': None, 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'l1', 'random_state': 42, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}
+2026-12-04 18:20:49,544 - INFO - HyperTuning time for Classifier LR: GridSearch: 0.000 seconds
+2026-12-04 18:20:49,736 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:20:49,736 - INFO - {'Classifier': 'LR', 'Accuracy': 89.49, 'Precision': 86.43, 'Recall': 93.74, 'F1-score': 89.93, 'F1-micro': 89.49, 'F1-weight': 89.46, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,736 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:20:49,737 - INFO - {'Classifier': 'LR', 'Accuracy': 88.04, 'Precision': 84.04, 'Recall': 93.96, 'F1-score': 88.72, 'F1-micro': 88.04, 'F1-weight': 88.0, 'Brier': 0.09, 'AUC': 0.94, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,737 - INFO - {'Classifier': 'LR', 'Accuracy': 89.49, 'Precision': 86.44, 'Recall': 93.7, 'F1-score': 89.92, 'F1-micro': 89.49, 'F1-weight': 89.47, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,737 - INFO - {'Classifier': 'LR', 'Accuracy': 90.67, 'Precision': 88.34, 'Recall': 93.68, 'F1-score': 90.93, 'F1-micro': 90.67, 'F1-weight': 90.66, 'Brier': 0.08, 'AUC': 0.96, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,737 - INFO - {'Classifier': 'LR', 'Accuracy': 88.3, 'Precision': 84.73, 'Recall': 93.42, 'F1-score': 88.86, 'F1-micro': 88.3, 'F1-weight': 88.27, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,737 - INFO - {'Classifier': 'LR', 'Accuracy': 90.92, 'Precision': 88.59, 'Recall': 93.95, 'F1-score': 91.19, 'F1-micro': 90.92, 'F1-weight': 90.91, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:20:49,737 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:20:49,737 - INFO - Training and evaluation time for LR: 0.634 seconds
+2026-12-04 18:20:49,737 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier ANN 
+2026-12-04 18:32:41,690 - INFO - {'model': None, 'build_fn': <function ANN at 0x000001B2EAC6E2A0>, 'warm_start': False, 'random_state': None, 'optimizer': 'rmsprop', 'loss': 'binary_crossentropy', 'metrics': None, 'batch_size': 32, 'validation_batch_size': None, 'verbose': 2, 'callbacks': [<keras.src.callbacks.early_stopping.EarlyStopping object at 0x000001B328AC1590>], 'validation_split': 0.0, 'shuffle': True, 'run_eagerly': False, 'epochs': 50, 'class_weight': None, 'model__activation': 'relu', 'model__neurons': 128, 'model__optimizer': 'rmsprop'}
+2026-12-04 18:32:41,690 - INFO - HyperTuning time for Classifier ANN: GridSearch: 712.000 seconds
+2026-12-04 18:33:06,095 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:33:06,095 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.88, 'Precision': 88.04, 'Recall': 94.64, 'F1-score': 91.21, 'F1-micro': 90.88, 'F1-weight': 90.86, 'Brier': nan, 'AUC': nan, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:33:06,096 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:33:06,096 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.14, 'Precision': 86.26, 'Recall': 95.54, 'F1-score': 90.66, 'F1-micro': 90.14, 'F1-weight': 90.12, 'Brier': nan, 'AUC': nan, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:33:06,096 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.93, 'Precision': 88.05, 'Recall': 94.75, 'F1-score': 91.28, 'F1-micro': 90.93, 'F1-weight': 90.92, 'Brier': nan, 'AUC': nan, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:33:06,096 - INFO - {'Classifier': 'ANN', 'Accuracy': 91.85, 'Precision': 88.78, 'Recall': 95.79, 'F1-score': 92.15, 'F1-micro': 91.85, 'F1-weight': 91.84, 'Brier': nan, 'AUC': nan, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:33:06,096 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.41, 'Precision': 87.9, 'Recall': 93.68, 'F1-score': 90.7, 'F1-micro': 90.41, 'F1-weight': 90.4, 'Brier': nan, 'AUC': nan, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:33:06,096 - INFO - {'Classifier': 'ANN', 'Accuracy': 91.05, 'Precision': 89.2, 'Recall': 93.42, 'F1-score': 91.26, 'F1-micro': 91.05, 'F1-weight': 91.05, 'Brier': nan, 'AUC': nan, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 18:33:06,096 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:33:06,096 - INFO - Training and evaluation time for ANN: 736.359 seconds
+2026-12-04 18:33:06,096 - INFO -  ====================  Rename Class_Clean_Balanced.csv  ==================== 
+2026-12-04 18:33:06,200 - INFO - Initial dataset shape: 7502 rows, 46 columns
+2026-12-04 18:33:06,221 - INFO - No columns to drop.
+2026-12-04 18:33:06,222 - INFO - Final dataset shape after dropping columns and remove duplicates: 7502 rows, 46 columns
+2026-12-04 18:33:06,260 - INFO - Instances before balancing: Counter({0: 3751, 1: 3751})
+2026-12-04 18:33:06,274 - INFO - Instances after balancing: Counter({0: 3751, 1: 3751})
+2026-12-04 18:33:06,283 - INFO - Preprocessing time: 0.185 seconds
+2026-12-04 18:33:06,290 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier RF 
+2026-12-04 18:33:14,974 - INFO - {'bootstrap': True, 'ccp_alpha': 0.0, 'class_weight': None, 'criterion': 'entropy', 'max_depth': 15, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 100, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}
+2026-12-04 18:33:14,974 - INFO - HyperTuning time for Classifier RF: GridSearch: 9.000 seconds
+2026-12-04 18:33:15,482 - INFO - --------------------- Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:33:15,482 - INFO - {'Classifier': 'RF', 'Accuracy': 92.71, 'Precision': 92.06, 'Recall': 93.52, 'F1-score': 92.78, 'F1-micro': 92.71, 'F1-weight': 92.71, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.85, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:33:15,483 - INFO - --------------------- Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:33:15,483 - INFO - {'Classifier': 'RF', 'Accuracy': 92.24, 'Precision': 91.7, 'Recall': 92.92, 'F1-score': 92.31, 'F1-micro': 92.24, 'F1-weight': 92.24, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.85, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:33:15,483 - INFO - {'Classifier': 'RF', 'Accuracy': 92.67, 'Precision': 90.68, 'Recall': 95.11, 'F1-score': 92.84, 'F1-micro': 92.67, 'F1-weight': 92.66, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.85, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:33:15,483 - INFO - {'Classifier': 'RF', 'Accuracy': 92.44, 'Precision': 92.44, 'Recall': 92.44, 'F1-score': 92.44, 'F1-micro': 92.44, 'F1-weight': 92.44, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.85, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:33:15,483 - INFO - {'Classifier': 'RF', 'Accuracy': 93.11, 'Precision': 92.92, 'Recall': 93.33, 'F1-score': 93.13, 'F1-micro': 93.11, 'F1-weight': 93.11, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.85, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:33:15,483 - INFO - {'Classifier': 'RF', 'Accuracy': 93.11, 'Precision': 92.54, 'Recall': 93.78, 'F1-score': 93.16, 'F1-micro': 93.11, 'F1-weight': 93.11, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.85, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:33:15,483 - INFO - --------------------- Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:33:15,483 - INFO - Training and evaluation time for RF: 9.194 seconds
+2026-12-04 18:33:15,484 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier XGB 
+2026-12-04 18:34:27,335 - INFO - {'objective': 'binary:logistic', 'base_score': None, 'booster': None, 'callbacks': None, 'colsample_bylevel': None, 'colsample_bynode': None, 'colsample_bytree': 0.6, 'device': None, 'early_stopping_rounds': None, 'enable_categorical': False, 'eval_metric': None, 'feature_types': None, 'feature_weights': None, 'gamma': None, 'grow_policy': None, 'importance_type': None, 'interaction_constraints': None, 'learning_rate': 0.01, 'max_bin': None, 'max_cat_threshold': None, 'max_cat_to_onehot': None, 'max_delta_step': None, 'max_depth': 9, 'max_leaves': None, 'min_child_weight': None, 'missing': nan, 'monotone_constraints': None, 'multi_strategy': None, 'n_estimators': 500, 'n_jobs': -1, 'num_parallel_tree': None, 'random_state': 42, 'reg_alpha': None, 'reg_lambda': None, 'sampling_method': None, 'scale_pos_weight': None, 'subsample': 0.7, 'tree_method': None, 'validate_parameters': None, 'verbosity': None}
+2026-12-04 18:34:27,335 - INFO - HyperTuning time for Classifier XGB: GridSearch: 72.000 seconds
+2026-12-04 18:34:29,220 - INFO - --------------------- Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:34:29,220 - INFO - {'Classifier': 'XGB', 'Accuracy': 93.6, 'Precision': 93.71, 'Recall': 93.52, 'F1-score': 93.6, 'F1-micro': 93.6, 'F1-weight': 93.6, 'Brier': 0.05, 'AUC': 0.99, 'MCC': 0.87, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,220 - INFO - --------------------- Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:34:29,220 - INFO - {'Classifier': 'XGB', 'Accuracy': 93.13, 'Precision': 92.21, 'Recall': 94.25, 'F1-score': 93.22, 'F1-micro': 93.13, 'F1-weight': 93.13, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.87, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,220 - INFO - {'Classifier': 'XGB', 'Accuracy': 93.11, 'Precision': 92.54, 'Recall': 93.78, 'F1-score': 93.16, 'F1-micro': 93.11, 'F1-weight': 93.11, 'Brier': 0.05, 'AUC': 0.99, 'MCC': 0.87, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,220 - INFO - {'Classifier': 'XGB', 'Accuracy': 93.78, 'Precision': 95.39, 'Recall': 92.0, 'F1-score': 93.67, 'F1-micro': 93.78, 'F1-weight': 93.78, 'Brier': 0.05, 'AUC': 0.99, 'MCC': 0.87, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,221 - INFO - {'Classifier': 'XGB', 'Accuracy': 94.44, 'Precision': 94.64, 'Recall': 94.22, 'F1-score': 94.43, 'F1-micro': 94.44, 'F1-weight': 94.44, 'Brier': 0.04, 'AUC': 0.99, 'MCC': 0.87, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,221 - INFO - {'Classifier': 'XGB', 'Accuracy': 93.56, 'Precision': 93.75, 'Recall': 93.33, 'F1-score': 93.54, 'F1-micro': 93.56, 'F1-weight': 93.56, 'Brier': 0.05, 'AUC': 0.99, 'MCC': 0.87, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,221 - INFO - --------------------- Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:34:29,221 - INFO - Training and evaluation time for XGB: 73.738 seconds
+2026-12-04 18:34:29,221 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier LR 
+2026-12-04 18:34:29,502 - INFO - {'C': 10.0, 'class_weight': None, 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'l1', 'random_state': 42, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}
+2026-12-04 18:34:29,502 - INFO - HyperTuning time for Classifier LR: GridSearch: 0.000 seconds
+2026-12-04 18:34:29,572 - INFO - --------------------- Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:34:29,572 - INFO - {'Classifier': 'LR', 'Accuracy': 90.71, 'Precision': 87.75, 'Recall': 94.67, 'F1-score': 91.07, 'F1-micro': 90.71, 'F1-weight': 90.7, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,572 - INFO - --------------------- Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:34:29,572 - INFO - {'Classifier': 'LR', 'Accuracy': 92.02, 'Precision': 88.93, 'Recall': 96.02, 'F1-score': 92.34, 'F1-micro': 92.02, 'F1-weight': 92.0, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,572 - INFO - {'Classifier': 'LR', 'Accuracy': 90.67, 'Precision': 87.04, 'Recall': 95.56, 'F1-score': 91.1, 'F1-micro': 90.67, 'F1-weight': 90.64, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,573 - INFO - {'Classifier': 'LR', 'Accuracy': 90.44, 'Precision': 87.3, 'Recall': 94.67, 'F1-score': 90.83, 'F1-micro': 90.44, 'F1-weight': 90.43, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,573 - INFO - {'Classifier': 'LR', 'Accuracy': 90.44, 'Precision': 88.89, 'Recall': 92.44, 'F1-score': 90.63, 'F1-micro': 90.44, 'F1-weight': 90.44, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,573 - INFO - {'Classifier': 'LR', 'Accuracy': 90.0, 'Precision': 86.59, 'Recall': 94.67, 'F1-score': 90.45, 'F1-micro': 90.0, 'F1-weight': 89.98, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:34:29,573 - INFO - --------------------- Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:34:29,573 - INFO - Training and evaluation time for LR: 0.352 seconds
+2026-12-04 18:34:29,573 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier ANN 
+2026-12-04 18:42:55,300 - INFO - {'model': None, 'build_fn': <function ANN at 0x000001B2EAC6E2A0>, 'warm_start': False, 'random_state': None, 'optimizer': 'rmsprop', 'loss': 'binary_crossentropy', 'metrics': None, 'batch_size': 32, 'validation_batch_size': None, 'verbose': 2, 'callbacks': [<keras.src.callbacks.early_stopping.EarlyStopping object at 0x000001B34E200D10>], 'validation_split': 0.0, 'shuffle': True, 'run_eagerly': False, 'epochs': 50, 'class_weight': None, 'model__activation': 'relu', 'model__neurons': 128, 'model__optimizer': 'adam'}
+2026-12-04 18:42:55,300 - INFO - HyperTuning time for Classifier ANN: GridSearch: 506.000 seconds
+2026-12-04 18:43:16,520 - INFO - --------------------- Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:43:16,520 - INFO - {'Classifier': 'ANN', 'Accuracy': 91.51, 'Precision': 89.74, 'Recall': 93.87, 'F1-score': 91.71, 'F1-micro': 91.51, 'F1-weight': 91.5, 'Brier': nan, 'AUC': nan, 'MCC': 0.83, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:43:16,521 - INFO - --------------------- Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:43:16,521 - INFO - {'Classifier': 'ANN', 'Accuracy': 92.46, 'Precision': 92.11, 'Recall': 92.92, 'F1-score': 92.51, 'F1-micro': 92.46, 'F1-weight': 92.46, 'Brier': nan, 'AUC': nan, 'MCC': 0.83, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:43:16,521 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.89, 'Precision': 91.82, 'Recall': 89.78, 'F1-score': 90.79, 'F1-micro': 90.89, 'F1-weight': 90.89, 'Brier': nan, 'AUC': nan, 'MCC': 0.83, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:43:16,521 - INFO - {'Classifier': 'ANN', 'Accuracy': 92.0, 'Precision': 89.87, 'Recall': 94.67, 'F1-score': 92.21, 'F1-micro': 92.0, 'F1-weight': 91.99, 'Brier': nan, 'AUC': nan, 'MCC': 0.83, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:43:16,521 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.89, 'Precision': 87.7, 'Recall': 95.11, 'F1-score': 91.26, 'F1-micro': 90.89, 'F1-weight': 90.87, 'Brier': nan, 'AUC': nan, 'MCC': 0.83, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:43:16,521 - INFO - {'Classifier': 'ANN', 'Accuracy': 91.33, 'Precision': 87.2, 'Recall': 96.89, 'F1-score': 91.79, 'F1-micro': 91.33, 'F1-weight': 91.31, 'Brier': nan, 'AUC': nan, 'MCC': 0.83, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 18:43:16,521 - INFO - --------------------- Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:43:16,521 - INFO - Training and evaluation time for ANN: 526.947 seconds
+2026-12-04 18:43:16,521 - INFO -  ====================  Extract Superclass_Clean_Balanced.csv  ==================== 
+2026-12-04 18:43:16,730 - INFO - Initial dataset shape: 19662 rows, 46 columns
+2026-12-04 18:43:16,769 - INFO - No columns to drop.
+2026-12-04 18:43:16,769 - INFO - Final dataset shape after dropping columns and remove duplicates: 19662 rows, 46 columns
+2026-12-04 18:43:16,820 - INFO - Instances before balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 18:43:16,838 - INFO - Instances after balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 18:43:16,855 - INFO - Preprocessing time: 0.333 seconds
+2026-12-04 18:43:16,870 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier RF 
+2026-12-04 18:43:40,463 - INFO - {'bootstrap': True, 'ccp_alpha': 0.0, 'class_weight': None, 'criterion': 'entropy', 'max_depth': None, 'max_features': 'sqrt', 'max_leaf_nodes': None, 'max_samples': None, 'min_impurity_decrease': 0.0, 'min_samples_leaf': 1, 'min_samples_split': 2, 'min_weight_fraction_leaf': 0.0, 'monotonic_cst': None, 'n_estimators': 200, 'n_jobs': None, 'oob_score': False, 'random_state': 42, 'verbose': 0, 'warm_start': False}
+2026-12-04 18:43:40,463 - INFO - HyperTuning time for Classifier RF: GridSearch: 24.000 seconds
+2026-12-04 18:43:42,823 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:43:42,823 - INFO - {'Classifier': 'RF', 'Accuracy': 90.54, 'Precision': 89.55, 'Recall': 91.8, 'F1-score': 90.65, 'F1-micro': 90.54, 'F1-weight': 90.54, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:43:42,823 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:43:42,824 - INFO - {'Classifier': 'RF', 'Accuracy': 91.53, 'Precision': 90.56, 'Recall': 92.71, 'F1-score': 91.62, 'F1-micro': 91.53, 'F1-weight': 91.52, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:43:42,824 - INFO - {'Classifier': 'RF', 'Accuracy': 92.29, 'Precision': 90.18, 'Recall': 94.92, 'F1-score': 92.49, 'F1-micro': 92.29, 'F1-weight': 92.28, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:43:42,824 - INFO - {'Classifier': 'RF', 'Accuracy': 89.49, 'Precision': 88.2, 'Recall': 91.19, 'F1-score': 89.67, 'F1-micro': 89.49, 'F1-weight': 89.49, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:43:42,824 - INFO - {'Classifier': 'RF', 'Accuracy': 90.34, 'Precision': 89.4, 'Recall': 91.53, 'F1-score': 90.45, 'F1-micro': 90.34, 'F1-weight': 90.34, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:43:42,824 - INFO - {'Classifier': 'RF', 'Accuracy': 89.06, 'Precision': 89.4, 'Recall': 88.64, 'F1-score': 89.02, 'F1-micro': 89.06, 'F1-weight': 89.06, 'Brier': 0.08, 'AUC': 0.96, 'MCC': 0.81, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:43:42,824 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:43:42,824 - INFO - Training and evaluation time for RF: 25.954 seconds
+2026-12-04 18:43:42,826 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier XGB 
+2026-12-04 18:45:45,429 - INFO - {'objective': 'binary:logistic', 'base_score': None, 'booster': None, 'callbacks': None, 'colsample_bylevel': None, 'colsample_bynode': None, 'colsample_bytree': 1.0, 'device': None, 'early_stopping_rounds': None, 'enable_categorical': False, 'eval_metric': None, 'feature_types': None, 'feature_weights': None, 'gamma': None, 'grow_policy': None, 'importance_type': None, 'interaction_constraints': None, 'learning_rate': 0.1, 'max_bin': None, 'max_cat_threshold': None, 'max_cat_to_onehot': None, 'max_delta_step': None, 'max_depth': 9, 'max_leaves': None, 'min_child_weight': None, 'missing': nan, 'monotone_constraints': None, 'multi_strategy': None, 'n_estimators': 100, 'n_jobs': -1, 'num_parallel_tree': None, 'random_state': 42, 'reg_alpha': None, 'reg_lambda': None, 'sampling_method': None, 'scale_pos_weight': None, 'subsample': 1.0, 'tree_method': None, 'validate_parameters': None, 'verbosity': None}
+2026-12-04 18:45:45,429 - INFO - HyperTuning time for Classifier XGB: GridSearch: 123.000 seconds
+2026-12-04 18:45:46,481 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:45:46,482 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.12, 'Precision': 90.56, 'Recall': 91.83, 'F1-score': 91.17, 'F1-micro': 91.12, 'F1-weight': 91.11, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:46,482 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:45:46,482 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.69, 'Precision': 91.28, 'Recall': 92.2, 'F1-score': 91.74, 'F1-micro': 91.69, 'F1-weight': 91.69, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:46,483 - INFO - {'Classifier': 'XGB', 'Accuracy': 92.37, 'Precision': 90.19, 'Recall': 95.08, 'F1-score': 92.57, 'F1-micro': 92.37, 'F1-weight': 92.37, 'Brier': 0.06, 'AUC': 0.98, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:46,483 - INFO - {'Classifier': 'XGB', 'Accuracy': 90.0, 'Precision': 88.82, 'Recall': 91.53, 'F1-score': 90.15, 'F1-micro': 90.0, 'F1-weight': 90.0, 'Brier': 0.08, 'AUC': 0.97, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:46,484 - INFO - {'Classifier': 'XGB', 'Accuracy': 91.1, 'Precision': 90.62, 'Recall': 91.69, 'F1-score': 91.15, 'F1-micro': 91.1, 'F1-weight': 91.1, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:46,484 - INFO - {'Classifier': 'XGB', 'Accuracy': 90.42, 'Precision': 91.92, 'Recall': 88.64, 'F1-score': 90.25, 'F1-micro': 90.42, 'F1-weight': 90.41, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:46,485 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:45:46,485 - INFO - Training and evaluation time for XGB: 123.660 seconds
+2026-12-04 18:45:46,486 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier LR 
+2026-12-04 18:45:47,341 - INFO - {'C': 10.0, 'class_weight': None, 'dual': False, 'fit_intercept': True, 'intercept_scaling': 1, 'l1_ratio': 0.0, 'max_iter': 1000, 'n_jobs': None, 'penalty': 'l1', 'random_state': 42, 'solver': 'liblinear', 'tol': 0.0001, 'verbose': 0, 'warm_start': False}
+2026-12-04 18:45:47,341 - INFO - HyperTuning time for Classifier LR: GridSearch: 1.000 seconds
+2026-12-04 18:45:47,557 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 18:45:47,557 - INFO - {'Classifier': 'LR', 'Accuracy': 87.91, 'Precision': 83.97, 'Recall': 93.73, 'F1-score': 88.58, 'F1-micro': 87.91, 'F1-weight': 87.87, 'Brier': 0.09, 'AUC': 0.93, 'MCC': 0.76, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:47,558 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 18:45:47,558 - INFO - {'Classifier': 'LR', 'Accuracy': 88.9, 'Precision': 84.93, 'Recall': 94.58, 'F1-score': 89.49, 'F1-micro': 88.9, 'F1-weight': 88.86, 'Brier': 0.09, 'AUC': 0.94, 'MCC': 0.76, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:47,558 - INFO - {'Classifier': 'LR', 'Accuracy': 89.24, 'Precision': 84.71, 'Recall': 95.76, 'F1-score': 89.9, 'F1-micro': 89.24, 'F1-weight': 89.19, 'Brier': 0.08, 'AUC': 0.94, 'MCC': 0.76, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:47,558 - INFO - {'Classifier': 'LR', 'Accuracy': 85.76, 'Precision': 81.78, 'Recall': 92.03, 'F1-score': 86.6, 'F1-micro': 85.76, 'F1-weight': 85.71, 'Brier': 0.1, 'AUC': 0.92, 'MCC': 0.76, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:47,559 - INFO - {'Classifier': 'LR', 'Accuracy': 88.31, 'Precision': 84.66, 'Recall': 93.56, 'F1-score': 88.89, 'F1-micro': 88.31, 'F1-weight': 88.27, 'Brier': 0.09, 'AUC': 0.93, 'MCC': 0.76, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:47,559 - INFO - {'Classifier': 'LR', 'Accuracy': 87.36, 'Precision': 83.77, 'Recall': 92.71, 'F1-score': 88.01, 'F1-micro': 87.36, 'F1-weight': 87.33, 'Brier': 0.1, 'AUC': 0.93, 'MCC': 0.76, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 18:45:47,559 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 18:45:47,559 - INFO - Training and evaluation time for LR: 1.074 seconds
+2026-12-04 18:45:47,559 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier ANN 
+2026-12-04 19:02:44,899 - INFO - {'model': None, 'build_fn': <function ANN at 0x000001B2EAC6E2A0>, 'warm_start': False, 'random_state': None, 'optimizer': 'rmsprop', 'loss': 'binary_crossentropy', 'metrics': None, 'batch_size': 32, 'validation_batch_size': None, 'verbose': 2, 'callbacks': [<keras.src.callbacks.early_stopping.EarlyStopping object at 0x000001B372FD1790>], 'validation_split': 0.0, 'shuffle': True, 'run_eagerly': False, 'epochs': 50, 'class_weight': None, 'model__activation': 'relu', 'model__neurons': 128, 'model__optimizer': 'adam'}
+2026-12-04 19:02:44,899 - INFO - HyperTuning time for Classifier ANN: GridSearch: 1017.000 seconds
+2026-12-04 19:03:19,409 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 19:03:19,410 - INFO - {'Classifier': 'ANN', 'Accuracy': 89.85, 'Precision': 88.14, 'Recall': 92.1, 'F1-score': 90.07, 'F1-micro': 89.85, 'F1-weight': 89.84, 'Brier': nan, 'AUC': nan, 'MCC': 0.8, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 19:03:19,410 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 19:03:19,410 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.17, 'Precision': 87.26, 'Recall': 94.07, 'F1-score': 90.54, 'F1-micro': 90.17, 'F1-weight': 90.15, 'Brier': nan, 'AUC': nan, 'MCC': 0.8, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 19:03:19,410 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.68, 'Precision': 88.46, 'Recall': 93.56, 'F1-score': 90.94, 'F1-micro': 90.68, 'F1-weight': 90.67, 'Brier': nan, 'AUC': nan, 'MCC': 0.8, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 19:03:19,410 - INFO - {'Classifier': 'ANN', 'Accuracy': 89.15, 'Precision': 87.14, 'Recall': 91.86, 'F1-score': 89.44, 'F1-micro': 89.15, 'F1-weight': 89.14, 'Brier': nan, 'AUC': nan, 'MCC': 0.8, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 19:03:19,410 - INFO - {'Classifier': 'ANN', 'Accuracy': 90.08, 'Precision': 88.83, 'Recall': 91.69, 'F1-score': 90.24, 'F1-micro': 90.08, 'F1-weight': 90.08, 'Brier': nan, 'AUC': nan, 'MCC': 0.8, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 19:03:19,410 - INFO - {'Classifier': 'ANN', 'Accuracy': 89.14, 'Precision': 89.02, 'Recall': 89.32, 'F1-score': 89.17, 'F1-micro': 89.14, 'F1-weight': 89.14, 'Brier': nan, 'AUC': nan, 'MCC': 0.8, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 19:03:19,410 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 19:03:19,410 - INFO - Training and evaluation time for ANN: 1051.851 seconds
+2026-12-04 19:03:19,411 - INFO - ========================================================================
+2026-12-04 19:03:19,411 - INFO - 				DONE
+2026-12-04 19:03:19,411 - INFO - 				Time (minutes): 85
+2026-12-04 19:03:19,411 - INFO - ========================================================================
+2026-12-04 14:51:59,180 - INFO -  ====================  Extract Interface_Clean_Balanced.csv  ==================== 
+2026-12-04 14:51:59,330 - INFO - Initial dataset shape: 19662 rows, 46 columns
+2026-12-04 14:51:59,382 - INFO - No columns to drop.
+2026-12-04 14:51:59,382 - INFO - Final dataset shape after dropping columns and remove duplicates: 19662 rows, 46 columns
+2026-12-04 14:51:59,439 - INFO - Instances before balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 14:51:59,468 - INFO - Instances after balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 14:51:59,491 - INFO - Preprocessing time: 0.309 seconds
+2026-12-04 14:51:59,508 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier SVM 
+2026-12-04 14:58:04,334 - INFO - {'C': 10.0, 'break_ties': False, 'cache_size': 1000, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', 'degree': 3, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': 5000, 'probability': True, 'random_state': 42, 'shrinking': True, 'tol': 0.001, 'verbose': False}
+2026-12-04 14:58:04,334 - INFO - HyperTuning time for Classifier SVM: GridSearch: 365.000 seconds
+2026-12-04 14:58:11,068 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 14:58:11,068 - INFO - {'Classifier': 'SVM', 'Accuracy': 86.79, 'Precision': 82.6, 'Recall': 93.25, 'F1-score': 87.6, 'F1-micro': 86.79, 'F1-weight': 86.74, 'Brier': 0.09, 'AUC': 0.94, 'MCC': 0.74, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 14:58:11,068 - INFO - --------------------- Extract Interface_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 14:58:11,069 - INFO - {'Classifier': 'SVM', 'Accuracy': 87.29, 'Precision': 83.43, 'Recall': 93.05, 'F1-score': 87.98, 'F1-micro': 87.29, 'F1-weight': 87.25, 'Brier': 0.09, 'AUC': 0.95, 'MCC': 0.74, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 14:58:11,069 - INFO - {'Classifier': 'SVM', 'Accuracy': 87.46, 'Precision': 83.28, 'Recall': 93.73, 'F1-score': 88.2, 'F1-micro': 87.46, 'F1-weight': 87.41, 'Brier': 0.09, 'AUC': 0.95, 'MCC': 0.74, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 14:58:11,069 - INFO - {'Classifier': 'SVM', 'Accuracy': 85.25, 'Precision': 81.14, 'Recall': 91.86, 'F1-score': 86.17, 'F1-micro': 85.25, 'F1-weight': 85.19, 'Brier': 0.1, 'AUC': 0.93, 'MCC': 0.74, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 14:58:11,069 - INFO - {'Classifier': 'SVM', 'Accuracy': 86.95, 'Precision': 83.13, 'Recall': 92.71, 'F1-score': 87.66, 'F1-micro': 86.95, 'F1-weight': 86.91, 'Brier': 0.09, 'AUC': 0.94, 'MCC': 0.74, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 14:58:11,069 - INFO - {'Classifier': 'SVM', 'Accuracy': 87.02, 'Precision': 81.99, 'Recall': 94.92, 'F1-score': 87.98, 'F1-micro': 87.02, 'F1-weight': 86.94, 'Brier': 0.09, 'AUC': 0.95, 'MCC': 0.74, 'Type': <class 'type'>, 'Dataset': 'Extract Interface_Clean_Balanced.csv'}
+2026-12-04 14:58:11,069 - INFO - --------------------- Extract Interface_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 14:58:11,069 - INFO - Training and evaluation time for SVM: 371.562 seconds
+2026-12-04 14:58:11,069 - INFO -  ====================  Move And Rename Class_Clean_Balanced.csv  ==================== 
+2026-12-04 14:58:11,227 - INFO - Initial dataset shape: 19662 rows, 46 columns
+2026-12-04 14:58:11,281 - INFO - No columns to drop.
+2026-12-04 14:58:11,281 - INFO - Final dataset shape after dropping columns and remove duplicates: 19662 rows, 46 columns
+2026-12-04 14:58:11,331 - INFO - Instances before balancing: Counter({1: 9831, 0: 9831})
+2026-12-04 14:58:11,351 - INFO - Instances after balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 14:58:11,368 - INFO - Preprocessing time: 0.297 seconds
+2026-12-04 14:58:11,383 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier SVM 
+2026-12-04 15:01:43,157 - INFO - {'C': 10.0, 'break_ties': False, 'cache_size': 1000, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', 'degree': 3, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': 5000, 'probability': True, 'random_state': 42, 'shrinking': True, 'tol': 0.001, 'verbose': False}
+2026-12-04 15:01:43,157 - INFO - HyperTuning time for Classifier SVM: GridSearch: 212.000 seconds
+2026-12-04 15:01:46,773 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 15:01:46,773 - INFO - {'Classifier': 'SVM', 'Accuracy': 94.19, 'Precision': 91.68, 'Recall': 97.22, 'F1-score': 94.36, 'F1-micro': 94.19, 'F1-weight': 94.18, 'Brier': 0.04, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:01:46,774 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 15:01:46,774 - INFO - {'Classifier': 'SVM', 'Accuracy': 95.51, 'Precision': 94.38, 'Recall': 96.78, 'F1-score': 95.56, 'F1-micro': 95.51, 'F1-weight': 95.51, 'Brier': 0.04, 'AUC': 0.99, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:01:46,774 - INFO - {'Classifier': 'SVM', 'Accuracy': 93.9, 'Precision': 91.11, 'Recall': 97.29, 'F1-score': 94.1, 'F1-micro': 93.9, 'F1-weight': 93.89, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:01:46,774 - INFO - {'Classifier': 'SVM', 'Accuracy': 94.15, 'Precision': 91.02, 'Recall': 97.97, 'F1-score': 94.37, 'F1-micro': 94.15, 'F1-weight': 94.14, 'Brier': 0.05, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:01:46,774 - INFO - {'Classifier': 'SVM', 'Accuracy': 93.98, 'Precision': 91.39, 'Recall': 97.12, 'F1-score': 94.17, 'F1-micro': 93.98, 'F1-weight': 93.98, 'Brier': 0.04, 'AUC': 0.98, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:01:46,774 - INFO - {'Classifier': 'SVM', 'Accuracy': 93.38, 'Precision': 90.51, 'Recall': 96.95, 'F1-score': 93.62, 'F1-micro': 93.38, 'F1-weight': 93.38, 'Brier': 0.05, 'AUC': 0.99, 'MCC': 0.89, 'Type': <class 'type'>, 'Dataset': 'Move And Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:01:46,774 - INFO - --------------------- Move And Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 15:01:46,774 - INFO - Training and evaluation time for SVM: 215.392 seconds
+2026-12-04 15:01:46,774 - INFO -  ====================  Extract Subclass_Clean_Balanced.csv  ==================== 
+2026-12-04 15:01:46,863 - INFO - Initial dataset shape: 12680 rows, 46 columns
+2026-12-04 15:01:46,889 - INFO - No columns to drop.
+2026-12-04 15:01:46,889 - INFO - Final dataset shape after dropping columns and remove duplicates: 12680 rows, 46 columns
+2026-12-04 15:01:46,937 - INFO - Instances before balancing: Counter({0: 6340, 1: 6340})
+2026-12-04 15:01:46,952 - INFO - Instances after balancing: Counter({0: 6340, 1: 6340})
+2026-12-04 15:01:46,963 - INFO - Preprocessing time: 0.188 seconds
+2026-12-04 15:01:46,973 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier SVM 
+2026-12-04 15:03:52,544 - INFO - {'C': 10.0, 'break_ties': False, 'cache_size': 1000, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', 'degree': 3, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': 5000, 'probability': True, 'random_state': 42, 'shrinking': True, 'tol': 0.001, 'verbose': False}
+2026-12-04 15:03:52,544 - INFO - HyperTuning time for Classifier SVM: GridSearch: 126.000 seconds
+2026-12-04 15:03:54,409 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 15:03:54,409 - INFO - {'Classifier': 'SVM', 'Accuracy': 89.17, 'Precision': 84.95, 'Recall': 95.21, 'F1-score': 89.79, 'F1-micro': 89.17, 'F1-weight': 89.13, 'Brier': 0.08, 'AUC': 0.96, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 15:03:54,410 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 15:03:54,410 - INFO - {'Classifier': 'SVM', 'Accuracy': 89.36, 'Precision': 84.88, 'Recall': 95.8, 'F1-score': 90.01, 'F1-micro': 89.36, 'F1-weight': 89.31, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 15:03:54,411 - INFO - {'Classifier': 'SVM', 'Accuracy': 89.75, 'Precision': 85.48, 'Recall': 95.8, 'F1-score': 90.35, 'F1-micro': 89.75, 'F1-weight': 89.71, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 15:03:54,411 - INFO - {'Classifier': 'SVM', 'Accuracy': 89.88, 'Precision': 85.48, 'Recall': 96.05, 'F1-score': 90.46, 'F1-micro': 89.88, 'F1-weight': 89.84, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 15:03:54,412 - INFO - {'Classifier': 'SVM', 'Accuracy': 87.91, 'Precision': 83.64, 'Recall': 94.21, 'F1-score': 88.61, 'F1-micro': 87.91, 'F1-weight': 87.86, 'Brier': 0.09, 'AUC': 0.94, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 15:03:54,412 - INFO - {'Classifier': 'SVM', 'Accuracy': 88.95, 'Precision': 85.24, 'Recall': 94.21, 'F1-score': 89.5, 'F1-micro': 88.95, 'F1-weight': 88.92, 'Brier': 0.08, 'AUC': 0.96, 'MCC': 0.79, 'Type': <class 'type'>, 'Dataset': 'Extract Subclass_Clean_Balanced.csv'}
+2026-12-04 15:03:54,412 - INFO - --------------------- Extract Subclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 15:03:54,413 - INFO - Training and evaluation time for SVM: 127.439 seconds
+2026-12-04 15:03:54,413 - INFO -  ====================  Rename Class_Clean_Balanced.csv  ==================== 
+2026-12-04 15:03:54,487 - INFO - Initial dataset shape: 7502 rows, 46 columns
+2026-12-04 15:03:54,505 - INFO - No columns to drop.
+2026-12-04 15:03:54,505 - INFO - Final dataset shape after dropping columns and remove duplicates: 7502 rows, 46 columns
+2026-12-04 15:03:54,543 - INFO - Instances before balancing: Counter({0: 3751, 1: 3751})
+2026-12-04 15:03:54,554 - INFO - Instances after balancing: Counter({0: 3751, 1: 3751})
+2026-12-04 15:03:54,562 - INFO - Preprocessing time: 0.147 seconds
+2026-12-04 15:03:54,569 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier SVM 
+2026-12-04 15:04:15,949 - INFO - {'C': 10.0, 'break_ties': False, 'cache_size': 1000, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', 'degree': 3, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': 5000, 'probability': True, 'random_state': 42, 'shrinking': True, 'tol': 0.001, 'verbose': False}
+2026-12-04 15:04:15,950 - INFO - HyperTuning time for Classifier SVM: GridSearch: 21.000 seconds
+2026-12-04 15:04:16,580 - INFO - --------------------- Rename Class_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 15:04:16,580 - INFO - {'Classifier': 'SVM', 'Accuracy': 90.49, 'Precision': 86.3, 'Recall': 96.27, 'F1-score': 91.01, 'F1-micro': 90.49, 'F1-weight': 90.46, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:04:16,580 - INFO - --------------------- Rename Class_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 15:04:16,580 - INFO - {'Classifier': 'SVM', 'Accuracy': 90.91, 'Precision': 86.85, 'Recall': 96.46, 'F1-score': 91.4, 'F1-micro': 90.91, 'F1-weight': 90.88, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:04:16,580 - INFO - {'Classifier': 'SVM', 'Accuracy': 90.22, 'Precision': 86.06, 'Recall': 96.0, 'F1-score': 90.76, 'F1-micro': 90.22, 'F1-weight': 90.19, 'Brier': 0.07, 'AUC': 0.97, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:04:16,581 - INFO - {'Classifier': 'SVM', 'Accuracy': 90.0, 'Precision': 85.71, 'Recall': 96.0, 'F1-score': 90.57, 'F1-micro': 90.0, 'F1-weight': 89.96, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:04:16,581 - INFO - {'Classifier': 'SVM', 'Accuracy': 92.0, 'Precision': 87.35, 'Recall': 98.22, 'F1-score': 92.47, 'F1-micro': 92.0, 'F1-weight': 91.97, 'Brier': 0.06, 'AUC': 0.97, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:04:16,581 - INFO - {'Classifier': 'SVM', 'Accuracy': 89.33, 'Precision': 85.54, 'Recall': 94.67, 'F1-score': 89.87, 'F1-micro': 89.33, 'F1-weight': 89.3, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.82, 'Type': <class 'type'>, 'Dataset': 'Rename Class_Clean_Balanced.csv'}
+2026-12-04 15:04:16,581 - INFO - --------------------- Rename Class_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 15:04:16,581 - INFO - Training and evaluation time for SVM: 22.012 seconds
+2026-12-04 15:04:16,581 - INFO -  ====================  Extract Superclass_Clean_Balanced.csv  ==================== 
+2026-12-04 15:04:16,756 - INFO - Initial dataset shape: 19662 rows, 46 columns
+2026-12-04 15:04:16,791 - INFO - No columns to drop.
+2026-12-04 15:04:16,791 - INFO - Final dataset shape after dropping columns and remove duplicates: 19662 rows, 46 columns
+2026-12-04 15:04:16,840 - INFO - Instances before balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 15:04:16,864 - INFO - Instances after balancing: Counter({0: 9831, 1: 9831})
+2026-12-04 15:04:16,881 - INFO - Preprocessing time: 0.299 seconds
+2026-12-04 15:04:16,895 - INFO - ======================   Hyperparameters Tuning GridSearch for Classifier SVM 
+2026-12-04 15:09:54,265 - INFO - {'C': 10.0, 'break_ties': False, 'cache_size': 1000, 'class_weight': None, 'coef0': 0.0, 'decision_function_shape': 'ovr', 'degree': 3, 'gamma': 'scale', 'kernel': 'rbf', 'max_iter': 5000, 'probability': True, 'random_state': 42, 'shrinking': True, 'tol': 0.001, 'verbose': False}
+2026-12-04 15:09:54,265 - INFO - HyperTuning time for Classifier SVM: GridSearch: 337.000 seconds
+2026-12-04 15:10:09,105 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__results ---------------------------------
+2026-12-04 15:10:09,106 - INFO - {'Classifier': 'SVM', 'Accuracy': 88.57, 'Precision': 84.18, 'Recall': 95.02, 'F1-score': 89.27, 'F1-micro': 88.57, 'F1-weight': 88.53, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 15:10:09,107 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv__details ---------------------------------
+2026-12-04 15:10:09,107 - INFO - {'Classifier': 'SVM', 'Accuracy': 90.76, 'Precision': 86.38, 'Recall': 96.78, 'F1-score': 91.29, 'F1-micro': 90.76, 'F1-weight': 90.73, 'Brier': 0.07, 'AUC': 0.96, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 15:10:09,107 - INFO - {'Classifier': 'SVM', 'Accuracy': 88.98, 'Precision': 84.53, 'Recall': 95.42, 'F1-score': 89.65, 'F1-micro': 88.98, 'F1-weight': 88.94, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 15:10:09,107 - INFO - {'Classifier': 'SVM', 'Accuracy': 87.97, 'Precision': 83.53, 'Recall': 94.58, 'F1-score': 88.71, 'F1-micro': 87.97, 'F1-weight': 87.91, 'Brier': 0.09, 'AUC': 0.94, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 15:10:09,107 - INFO - {'Classifier': 'SVM', 'Accuracy': 88.14, 'Precision': 83.99, 'Recall': 94.24, 'F1-score': 88.82, 'F1-micro': 88.14, 'F1-weight': 88.09, 'Brier': 0.08, 'AUC': 0.95, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 15:10:09,108 - INFO - {'Classifier': 'SVM', 'Accuracy': 87.02, 'Precision': 82.47, 'Recall': 94.07, 'F1-score': 87.89, 'F1-micro': 87.02, 'F1-weight': 86.96, 'Brier': 0.08, 'AUC': 0.96, 'MCC': 0.78, 'Type': <class 'type'>, 'Dataset': 'Extract Superclass_Clean_Balanced.csv'}
+2026-12-04 15:10:09,108 - INFO - --------------------- Extract Superclass_Clean_Balanced.csv Done! ---------------------------------
+2026-12-04 15:10:09,108 - INFO - Training and evaluation time for SVM: 352.213 seconds
+2026-12-04 15:10:09,111 - INFO - ========================================================================
+2026-12-04 15:10:09,111 - INFO - 				DONE
+2026-12-04 15:10:09,111 - INFO - 				Time (minutes): 18
+2026-12-04 15:10:09,112 - INFO - ========================================================================

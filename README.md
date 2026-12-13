@@ -1,8 +1,35 @@
-# Hyperparameter Tuning vs. Default Values: An Empirical Evaluation of Supervised Learning for Code Refactoring Prediction
-This repository contains the implementation and results of an empirical evaluation of Hyperparameter Tuning vs. Default Values of supervised learning  for predicting refactoring opportunities at the class, method, and variable levels.
-# 📁 Repository Structure and Content
-# 1. Code
-Python Code files implementing the empirical study.
+# Hyperparameter Optimization for Software Refactoring Prediction
+Replication package for the empirical evaluation of hyperparameter optimization strategies (**Default Baseline**, **Grid Search**, **Randomized Search**, and **Bayesian Optimization**) across five supervised learning classifiers (**Random Forest**, **XGBoost**, **SVM**, **Logistic Regression**, and **Artificial Neural Networks**) on class-, method-, and variable-level code refactoring datasets.
+
+## 📁 Repository Structure and Content
+## Code
+
+```text
+├── config.py                # Experiment settings, dataset paths, and search mode
+├── search_spaces.py         # Hyperparameter grids, distributions, and Bayesian spaces
+├── model_evaluation.py      # Tuning execution, stratified CV, and metric logging
+├── run_experiment.py        # Main entry point for end-to-end execution
+├── requirements.txt         # Python dependencies
+└── README.md                # Replication instructions
+```
+
+## Setup & Execution
+
+1. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+2. **Configure experiment settings** in `config.py` (set `SEARCH` to `'None'`, `'GridSearch'`, `'Randomized'`, or `'Bayesian'`, and select the target dataset list).
+
+3. **Run the pipeline:**
+   ```bash
+   python run_experiment.py
+   ```
+
+4. **Outputs:** Timestamped execution logs and per-fold evaluation metrics (`Accuracy`, `Precision`, `Recall`, and `F1`) are automatically saved under `results/<REFACTORING_LEVEL>/<TIMESTAMP>/`.
+
+
 # 2. Detailed Results
 
 | File | Description |
